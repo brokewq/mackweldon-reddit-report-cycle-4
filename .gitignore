@@ -1,0 +1,18 @@
+.claude/
+.DS_Store
+__pycache__/
+# working files that are not part of the published report
+build/
+extra/
+review/
+brief-options.html
+hero-options.html
+brief-status.html
+next-capture-keywords.txt
+ins_src/
+ins/insights.json
+thumbs/
+# not used by this report or internal notes
+README.md
+fonts/
+m81-logo.png
